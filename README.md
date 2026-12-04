@@ -1,57 +1,73 @@
 # [News Summary](https://kherrick.github.io/news-summary/)
 
+## Software Development & Open Source
+
+- [Laravel for COBOL](https://github.com/pihedy/laravel-cobol) ([comments](https://news.ycombinator.com/item?id=50748433))
+
+- [A Correctness Approach for Modern Systems Software](https://brooker.co.za/blog/2026/11/30/correctness) ([comments](https://lobste.rs/s/mtfwut/correctness_approach_for_modern_systems))
+
+- [All Software Sucks](https://harmful.cat-v.org/software/) ([comments](https://news.ycombinator.com/item?id=50745164))
+
+- [Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe) ([comments](https://news.ycombinator.com/item?id=50744619))
+
 ## AI & Technology
 
-- [Objections to \"AI\"](https://eugenrochko.com/robots) ([comments](https://news.ycombinator.com/item?id=50729515))
+- [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) ([comments](https://news.ycombinator.com/item?id=50748168))
 
-- [Nvidia Partners With SpaceX On 'Kyber Galaxy' Orbital AI System](https://tech.slashdot.org/story/26/12/02/0454231/nvidia-partners-with-spacex-on-kyber-galaxy-orbital-ai-system)
-
-- [Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor](https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244) ([comments](https://news.ycombinator.com/item?id=50727977))
-
-- [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) ([comments](https://news.ycombinator.com/item?id=50724017))
-
-- [Amazon Releases Its First Open-Weight Model 'Ergo'](https://slashdot.org/story/26/12/01/1839240/amazon-releases-its-first-open-weight-model-ergo)
-
-## Privacy, Security & Regulation
-
-- [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) ([comments](https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post))
+- [Transferring Human Thoughts into Qwen](https://ruxytrace.com/research/thought-transfer/) ([comments](https://news.ycombinator.com/item?id=50745210))
 
 - [Signal Slams Door On Prying AI Agents To Protect Privacy](https://soylentnews.org/article.pl?sid=26%2F12%2F01%2F0129218)
 
-- [Canada Joins UK, European Commission In Reporting AI-Assisted Cyberattack](https://news.slashdot.org/story/26/12/01/1850252/canada-joins-uk-european-commission-in-reporting-ai-assisted-cyberattack)
-
-- [Restricted NVIDIA Chips Were Installed At A Chinese Data Center Linked To Alice Huang](https://soylentnews.org/article.pl?sid=26%2F11%2F30%2F1241233)
-
-- [Finding your ISP router's credentials](https://xetera.dev/article/finding-your-isp-routers-credentials) ([comments](https://news.ycombinator.com/item?id=50723105))
-
 ## Hardware & Computing
 
-- [4 filesystem performance traps in the standard library](https://mropert.github.io/2026/11/24/filesystem_traps/) ([comments](https://lobste.rs/s/4or74i/4_filesystem_performance_traps_standard))
+- [Interview with Dov Alperin from Materialize on (streaming) databases](https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1) ([comments](https://lobste.rs/s/0niwef/interview_with_dov_alperin_from))
 
-- [counting large numbers of events in small floating point registers](https://dotat.at/@/2026-12-02-approx-count.html) ([comments](https://lobste.rs/s/azufox/counting_large_numbers_events_small))
+- [Introducing MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4) ([comments](https://news.ycombinator.com/item?id=50747624))
 
-- [Implementing 128-bit atomics in Cranelift](https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/) ([comments](https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift))
+- [WebGPU - Futhark on your GPU in your browser](https://futhark-lang.org/blog/2026-12-04-webgpu.html) ([comments](https://lobste.rs/s/bjeq2x/webgpu_futhark_on_your_gpu_your_browser))
 
-- [Shokado GPU Compiler Infrastructure](https://shokado.org/) ([comments](https://lobste.rs/s/dxno7i/shokado_gpu_compiler_infrastructure))
+- [Why x86 is unfathomably bloated](https://oxetene.net/why-x86-is-unfathomably-bloated/) ([comments](https://lobste.rs/s/q0vhdo/why_x86_is_unfathomably_bloated))
 
-- [Nvidia RTX Spark Laptops Can Now Run Ubuntu Linux Natively](https://news.slashdot.org/story/26/12/01/181224/nvidia-rtx-spark-laptops-can-now-run-ubuntu-linux-natively)
+- [The World's Fastest Computers Have a Problem: Keeping the Work Running](https://soylentnews.org/article.pl?sid=26%2F11%2F30%2F1255237)
 
-- [The Moat Is Sinking](https://sharamp.com/personal/moat/) ([comments](https://news.ycombinator.com/item?id=50721809))
+- [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) ([comments](https://news.ycombinator.com/item?id=50744609))
 
-## Space & Science
+## Privacy, Security & Regulation
+
+- [Court Forces Kalshi To Stop Offering Underage Sports Gambling In New York](https://yro.slashdot.org/story/26/12/03/072238/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york)
+
+- [Reuters: Hackers Breach US Air Force's Cloud Computing Platform](https://soylentnews.org/article.pl?sid=26%2F12%2F02%2F0217227)
+
+- [US Tech Companies Tell Organizations To Migrate To Advanced Encryption ASAP](https://it.slashdot.org/story/26/12/03/0648257/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-asap)
+
+## Culture, Society & Mobility
+
+- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) ([comments](https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone))
+
+- [After 15 Months With GrapheneOS, I Won't Go Back to Stock Android](https://soylentnews.org/article.pl?sid=26%2F12%2F02%2F0215237)
+
+- [Independent Scientists Find No Lead Contamination After Iowa Army Blast](https://news.slashdot.org/story/26/12/03/0521246/independent-scientists-find-no-lead-contamination-after-iowa-army-blast)
+
+- [Adobe nukes lifetime Acrobat Pro 2020 licenses](https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778) ([comments](https://news.ycombinator.com/item?id=50747415))
+
+- [World's Largest Wildlife Crossing Opens In California](https://news.slashdot.org/story/26/12/03/059258/worlds-largest-wildlife-crossing-opens-in-california)
+
+- [Bayer's 'Feed a Bee' campaign was used to fight bee protections](https://www.grilled.media/feed-a-bee/) ([comments](https://news.ycombinator.com/item?id=50746447))
+
+- [2027 Gem Fellowship: Applications are Open](https://www.mikeperham.com/2026/12/03/2027-gem-fellowship-applications-are-open/) ([comments](https://lobste.rs/s/mwhrta/2027_gem_fellowship_applications_are))
+
+- [Homo Erectus Lived In The Rainforest Alongside Denisovans](https://soylentnews.org/article.pl?sid=26%2F12%2F01%2F0143224)
+
+- [Music Can Enhance the Flavor of Your Food](https://soylentnews.org/article.pl?sid=26%2F12%2F01%2F0138249)
+
+- [Workers' share of economic pie has slid to less than 50%](https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236) ([comments](https://news.ycombinator.com/item?id=50745275))
 
 - [When Should We Listen for Alien Signals? Scientists Turn to Game Theory](https://soylentnews.org/article.pl?sid=26%2F12%2F01%2F0145212)
 
-- [We Shot a Ship Into an Asteroid to See If It Would Move. See the First Images of the Impact](https://soylentnews.org/article.pl?sid=26%2F11%2F29%2F0153201)
+- [The Most Glaring Contradiction in Jensen Huang's Testimony](https://yro.slashdot.org/story/26/12/02/219244/the-most-glaring-contradiction-in-jensen-huangs-testimony)
 
-## Software Development & Open Source
+- [An email, calendar, and contacts all-in-one engine is exciting, actually](https://ergaster.org/thoughts/pimalaya-first-stable-release/) ([comments](https://lobste.rs/s/2uwktl/email_calendar_contacts_all_one_engine_is))
 
-- [Continuwuity v26.11.0](https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0) ([comments](https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0))
+- [Apple Honors Warren Buffett On Their Homepage](https://slashdot.org/story/26/12/02/2019257/apple-honors-warren-buffett-on-their-homepage)
 
-- [Show HN: Code like a Viking (Hávamál programming language)](https://joisig.com/code-like-a-viking) ([comments](https://news.ycombinator.com/item?id=50727375))
-
-- [Creating Beveled Corners with “corner-shape”](https://www.joshwcomeau.com/css/bevel-corners/) ([comments](https://lobste.rs/s/0errbn/creating_beveled_corners_with_corner))
-
-- [TinyGo 0.45.0](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0) ([comments](https://news.ycombinator.com/item?id=50724771))
-
-- [DDD-3.5.0 - Debugger GUI released](https://sourceware.org/pipermail/gdb/2026-December/052392.html) ([comments](https://lobste.rs/s/rqzjdt/ddd_3_5_0_debugger_gui_released))
+- [Voltron Trailer Offers First Look At Live-Action Remake of 1980s Series](https://entertainment.slashdot.org/story/26/12/02/1844241/voltron-trailer-offers-first-look-at-live-action-remake-of-1980s-series)
