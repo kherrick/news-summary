@@ -2,64 +2,60 @@
 
 ## AI & Technology
 
-- [Practical Quantum Safe Bitcoin](https://github.com/EspressoSystems/PQSB) ([comments](https://news.ycombinator.com/item?id=50780464))
+- [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) ([comments](https://news.ycombinator.com/item?id=50787397))
+
+- [Expert commentaries on AI-generated mathematical proofs](https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf) ([comments](https://lobste.rs/s/msspgy/expert_commentaries_on_ai_generated))
+
+- [Learnings from running an LLM honeypot network](https://vectoral.com/blog/llm-honeypot-network) ([comments](https://news.ycombinator.com/item?id=50787125))
+
+- [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) ([comments](https://news.ycombinator.com/item?id=50785466))
 
 - [Blacklisted Chinese AI Firm Trained Models Using Company Reliant On Nvidia Chips, Researchers Say](https://slashdot.org/story/26/12/05/2227234/blacklisted-chinese-ai-firm-trained-models-using-company-reliant-on-nvidia-chips-researchers-say)
 
-- [Six Experts on Reclaiming AI for the Public Good](https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/) ([comments](https://news.ycombinator.com/item?id=50780151))
-
 - [AI Agents Enter the ‘Wet Lab’](https://soylentnews.org/article.pl?sid=26%2F12%2F03%2F1034206)
-
-- [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/) ([comments](https://news.ycombinator.com/item?id=50779417))
-
-- [What AI Regulation Could Learn From the Most Hazardous Industries in the World](https://soylentnews.org/article.pl?sid=26%2F12%2F02%2F0359202)
-
-- [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone) ([comments](https://news.ycombinator.com/item?id=50778976))
-
-- [“I know better than you”: Evaluating silent instruction overrides](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612) ([comments](https://news.ycombinator.com/item?id=50778581))
 
 ## Privacy, Security & Regulation
 
-- [Nvidia Sent Drafts of America's Export Control Rules to Chinese Companies for Review](https://news.slashdot.org/story/26/12/05/0951207/nvidia-sent-drafts-of-americas-export-control-rules-to-chinese-companies-for-review)
+- [Cop Pulled Over a Mom And Two Teens At Gunpoint After Another Mistaken Flock Alert](https://yro.slashdot.org/story/26/12/06/0424218/cop-pulled-over-a-mom-and-two-teens-at-gunpoint-after-another-mistaken-flock-alert)
 
-- [My second-hand 5G router came with a Tailscale backdoor named after me](https://blog.euhe.eu/posts/second-hand-router-backdoor/) ([comments](https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with))
+- [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) ([comments](https://news.ycombinator.com/item?id=50785014))
 
 ## Hardware & Computing
 
-- [Jensen Huang's Affair With Alice Continued After Nvidia Blacklisted Megaspeed](https://news.slashdot.org/story/26/12/05/1012252/jensen-huangs-affair-with-alice-continued-after-nvidia-blacklisted-megaspeed)
+- [Intel Hyper-Threading bug in multiple Core CPU generations](https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html) ([comments](https://lobste.rs/s/kghacv/intel_hyper_threading_bug_multiple_core))
 
-- [TSMC Adds $100 Billion To Arizona Chipmaking Buildout](https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout)
+- [For random numbers on the GPU, encrypt a counter](https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/) ([comments](https://lobste.rs/s/hsfd0y/for_random_numbers_on_gpu_encrypt_counter))
+
+- [Intel Xe3 vs Apple M2 bfloat16 gap](https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/) ([comments](https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap))
+
+- [Aseprite Model Maker 3D](https://puszke.itch.io/asepritemodelmaker) ([comments](https://lobste.rs/s/lzzjns/aseprite_model_maker_3d))
 
 ## Space & Science
 
+- [Chinese Crewed Lunar Landing Before 2030](https://soylentnews.org/article.pl?sid=26%2F12%2F04%2F145233)
+
+- [Ultrasound Reveals Glimpse Into Centuries-Old Language Change](https://soylentnews.org/article.pl?sid=26%2F12%2F04%2F143247)
+
 - [Resurrecting the European Space Shuttle Programme](https://soylentnews.org/article.pl?sid=26%2F12%2F03%2F1858241)
-
-- [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) ([comments](https://news.ycombinator.com/item?id=50780204))
-
-- [Nvidia Signs On To Elon Musk’s Space Datacenter Pipe Dream](https://soylentnews.org/article.pl?sid=26%2F12%2F03%2F115245)
-
-- [China May Have Tested a New Space Weapon in Orbit, Continuing Militarization of Space](https://tech.slashdot.org/story/26/12/05/0515239/china-may-have-tested-a-new-space-weapon-in-orbit-continuing-militarization-of-space)
 
 - [Gaia Goldmine: Dormant Blackholes](https://soylentnews.org/article.pl?sid=26%2F12%2F03%2F1042251)
 
+- [Space Mirror Startup Faces Criticism Before Next Year's Launch, Including Fears It Could End Astronomy](https://science.slashdot.org/story/26/12/05/2310255/space-mirror-startup-faces-criticism-before-next-years-launch-including-fears-it-could-end-astronomy)
+
 ## Software Development & Open Source
 
-- [Why we fail to build software](https://www.youtube.com/watch?v=vwCx2FraWYg) ([comments](https://lobste.rs/s/q13ncs/why_we_fail_build_software))
+- [The Last Human Release of SQLite](https://hackernoon.com/the-last-human-release-of-sqlite) ([comments](https://lobste.rs/s/cljmxt/last_human_release_sqlite))
+
+- [Slop Snaps? One Publisher Uploaded Over 100 Titles to Canonical's Snap Store in One Month](https://news.slashdot.org/story/26/12/06/205218/slop-snaps-one-publisher-uploaded-over-100-titles-to-canonicals-snap-store-in-one-month)
+
+- [What are the filter / map / reduce of error handling?](https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/) ([comments](https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling))
+
+- [Turning BIRD configuration language into NixOS modules through lexer and parser specifications](https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302) ([comments](https://lobste.rs/s/qlrrtq/turning_bird_configuration_language))
+
+- [The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life](https://linux.slashdot.org/story/26/12/06/0158217/the-last-supported-kernels-of-the-linux-5x-series-have-reached-end-of-life)
 
 - [Code.org: \"Learning To Code Was Never the End Goal\"](https://news.slashdot.org/story/26/12/06/0144233/codeorg-learning-to-code-was-never-the-end-goal)
 
-- [NixOS deployment tool Colmena 0.6.0 released](https://discourse.nixos.org/t/colmena-0-6-0-released/81681) ([comments](https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0))
+- [Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)](https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html) ([comments](https://lobste.rs/s/17y91s/trickles_stateless_network_stack_for))
 
-- [addEventListener discards duplicates](https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/) ([comments](https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates))
-
-- [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/) ([comments](https://news.ycombinator.com/item?id=50780145))
-
-- [Metronomes in JavaScript (2019)](https://meowni.ca/posts/metronomes/) ([comments](https://lobste.rs/s/kywhgy/metronomes_javascript_2019))
-
-- [Software purpose built for Nix](https://fzakaria.com/2026/12/04/software-purpose-built-for-nix) ([comments](https://lobste.rs/s/9brqxl/software_purpose_built_for_nix))
-
-- [Bitcoin Fell 65% and Nobody Hacked It](https://it.slashdot.org/story/26/12/05/0514221/bitcoin-fell-65-and-nobody-hacked-it)
-
-- [procinsh - Looking Inside Linux Like Ghost in the Shell](https://soylentnews.org/article.pl?sid=26%2F12%2F02%2F0346236)
-
-- [Snapshot tests in Gleam: smarter testing, less work](https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW) ([comments](https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing))
+- [Embedded Rust from Scratch](https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html) ([comments](https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch))
