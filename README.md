@@ -2,15 +2,21 @@
 
 ## AI & Technology
 
+- [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/) ([comments](https://news.ycombinator.com/item?id=50861666))
+
+- [Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning](https://arxiv.org/abs/2509.24372) ([comments](https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine))
+
 - [OpenAI Announces GPT-6.3 Astra After Lukewarm Reception To Previous Model](https://slashdot.org/story/26/12/11/1959239/openai-announces-gpt-63-astra-after-lukewarm-reception-to-previous-model)
+
+- [Bill Gates Says Cyberattacks Will Be 'Happening Every Week' As AI Proliferates](https://tech.slashdot.org/story/26/12/11/1720238/bill-gates-says-cyberattacks-will-be-happening-every-week-as-ai-proliferates)
 
 - [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) ([comments](https://news.ycombinator.com/item?id=50859326))
 
 - [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) ([comments](https://news.ycombinator.com/item?id=50857431))
 
-- [CISA Warns Of 'Numerous' AI Attacks On US Government, Critical Infrastructure Systems](https://soylentnews.org/article.pl?sid=26%2F12%2F08%2F1547219)
-
 ## Privacy, Security & Regulation
+
+- [Maryland Declares Emergency Amid Cyberattack On Unemployment Systems](https://yro.slashdot.org/story/26/12/11/2313208/maryland-declares-emergency-amid-cyberattack-on-unemployment-systems)
 
 - [Is Internet encryption broken?](https://soylentnews.org/article.pl?sid=26%2F12%2F11%2F0437247)
 
@@ -18,56 +24,46 @@
 
 - [The Passport Data of World Leaders Was Exposed By Flaws In Border Systems](https://yro.slashdot.org/story/26/12/11/1740238/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems)
 
-- [A Statement from Cryptography Researchers](https://cryptography-letter.ai/) ([comments](https://lobste.rs/s/qtl2h5/statement_from_cryptography))
+- [IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642) ([comments](https://news.ycombinator.com/item?id=50858627))
 
-- [NIH Director Says 'Havana Syndrome' Research Was Manipulated](https://science.slashdot.org/story/26/12/10/2322243/nih-director-says-havana-syndrome-research-was-manipulated)
+- [Cloudflare To Ditch Belgian DNS Service Rather Than Play Copyright Cop](https://tech.slashdot.org/story/26/12/10/2346241/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop)
 
 ## Hardware & Computing
 
 - [Discord Rolls Out Rust-Based Client With Lower RAM and CPU Usage](https://games.slashdot.org/story/26/12/11/2258242/discord-rolls-out-rust-based-client-with-lower-ram-and-cpu-usage)
 
-- [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/) ([comments](https://lobste.rs/s/vsqorr/risc_v_isa_manuals_ratified_as_iso_iec))
+- [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/) ([comments](https://news.ycombinator.com/item?id=50860741))
 
 - [Inside the Intel 8087 Chip: Logarithm Algorithms](https://soylentnews.org/article.pl?sid=26%2F12%2F08%2F2348205)
 
-- [Jensen Huang Pledges to Remake Chip Business to Prevent Smuggling](https://yro.slashdot.org/story/26/12/10/2333224/jensen-huang-pledges-to-remake-chip-business-to-prevent-smuggling)
+- [Sony's Camera BootROM Backdoor](https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html) ([comments](https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor))
+
+- [Servo 0.9.0 (or November in Servo)](https://servo.org/blog/2026/12/11/servo-0.9.0-release/) ([comments](https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo))
+
+## Space & Science
+
+- [NASA's Mars Odyssey Orbiter Runs Out Of Fuel After 25 Years](https://soylentnews.org/article.pl?sid=26%2F12%2F12%2F0256206)
+
+- [Here's What We Know About China's Recent Test Of A Space Weapon](https://soylentnews.org/article.pl?sid=26%2F12%2F11%2F0430224)
+
+- [Starlink Raises The Safety Bar, Sending 1,000 Satellites Back To Earth](https://soylentnews.org/article.pl?sid=26%2F12%2F08%2F2346210)
+
+- [After the Lead Detonation in Iowa](https://soylentnews.org/article.pl?sid=26%2F12%2F08%2F2340243)
 
 ## Software Development & Open Source
+
+- [Raymond Roussel's 1914 novel anticipated the age of digital resurrection](https://blue-continuum.com/the-invention-of-immortality) ([comments](https://news.ycombinator.com/item?id=50861843))
+
+- [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source) ([comments](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical))
 
 - [Hundreds of papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data) ([comments](https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly))
 
 - [jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) ([comments](https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative))
 
+- [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/) ([comments](https://lobste.rs/s/vsqorr/risc_v_isa_manuals_ratified_as_iso_iec))
+
 - [AI Won't Kill Open Source. It'll Just Work The Maintainers Into The Ground](https://soylentnews.org/article.pl?sid=26%2F12%2F08%2F2353207)
-
-- [Inko 0.22.0 released](https://inko-lang.org/news/inko-0-22-0-released/) ([comments](https://lobste.rs/s/b6ajw0/inko_0_22_0_released))
-
-## Culture, Society & Mobility
-
-- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) ([comments](https://news.ycombinator.com/item?id=50860580))
-
-- [Rise of US Delivery Drones Spurs Record Noise Complaints, DIY Flight Trackers](https://news.slashdot.org/story/26/12/11/2020214/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers)
-
-- [Portable Markdown – a PDF alternative](https://portablemarkdown.com/) ([comments](https://lobste.rs/s/jqbcwk/portable_markdown_pdf_alternative))
-
-- [Amodei is TIME's magazine Person of the Year 2026](https://soylentnews.org/article.pl?sid=26%2F12%2F11%2F0425245)
-
-- [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/) ([comments](https://news.ycombinator.com/item?id=50859459))
-
-- [Ohio Factory Making GM's EV Batteries Whirs Back To Life After Cyberattack](https://soylentnews.org/article.pl?sid=26%2F12%2F11%2F0423254)
 
 - [Honda Names 'Ace Developer' Mahito Shikama As Its Next CEO](https://tech.slashdot.org/story/26/12/11/0013222/honda-names-ace-developer-mahito-shikama-as-its-next-ceo)
 
-- [Cloudflare To Ditch Belgian DNS Service Rather Than Play Copyright Cop](https://tech.slashdot.org/story/26/12/10/2346241/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop)
-
-- [New Research Reveals Iron Age King Was Female](https://soylentnews.org/article.pl?sid=26%2F12%2F08%2F2343209)
-
-- [Putin Wants To Convert Arctic Coal Mines Into Underground Data Centers With US](https://news.slashdot.org/story/26/12/10/2357232/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us)
-
-- [After the Lead Detonation in Iowa](https://soylentnews.org/article.pl?sid=26%2F12%2F08%2F2340243)
-
-- [What are you doing this weekend?](https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend)
-
-- [1.111B Class .xyz domains](https://gowtham.dev/blog/1-111-class.html) ([comments](https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains))
-
-- [GTA6 Release (Might) Lower Crime Rate](https://soylentnews.org/article.pl?sid=26%2F12%2F08%2F1542205)
+- [Why write engineering blog posts?](https://writethatblog.substack.com/p/why-write-engineering-blog-posts) ([comments](https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts))
