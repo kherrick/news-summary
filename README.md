@@ -2,70 +2,52 @@
 
 ## AI & Technology
 
-- [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks) ([comments](https://news.ycombinator.com/item?id=50868625))
+- [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) ([comments](https://news.ycombinator.com/item?id=50870672))
 
-- [Trump Orders US Agencies to Use AI For Cyber Defense](https://yro.slashdot.org/story/26/12/12/0248239/trump-orders-us-agencies-to-use-ai-for-cyber-defense)
+- [AI-powered Cyberattacks Can Be Disrupted with Tetris, Pong, and NetHack](https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack)
 
 - [What is Neuralese, the AI ‘Language’ Microsoft is Warning About?](https://soylentnews.org/article.pl?sid=26%2F12%2F12%2F0310238)
 
-- [DeepSeek Plans Shanghai IPO At $250 Billion Valuation](https://slashdot.org/story/26/12/11/1830210/deepseek-plans-shanghai-ipo-at-250-billion-valuation)
+- [Trump Orders US Agencies to Use AI For Cyber Defense](https://yro.slashdot.org/story/26/12/12/0248239/trump-orders-us-agencies-to-use-ai-for-cyber-defense)
 
-- [AI Won't Kill Open Source. It'll Just Work The Maintainers Into The Ground](https://soylentnews.org/article.pl?sid=26%2F12%2F08%2F2353207)
+- [OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98) ([comments](https://news.ycombinator.com/item?id=50869544))
 
 ## Privacy, Security & Regulation
 
-- [Is Internet encryption broken?](https://soylentnews.org/article.pl?sid=26%2F12%2F11%2F0437247)
+- [SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers](https://subjective.work/blog/saenguine/en.html) ([comments](https://lobste.rs/s/enevyf/saenguine_wifi_auth_bypass_more_on))
 
-- [Set Up Your Own DNS over HTTPS (DoH) Service](https://altchan.org/hh/65) ([comments](https://news.ycombinator.com/item?id=50867722))
+- [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) ([comments](https://news.ycombinator.com/item?id=50870018))
+
+- [Is Internet encryption broken?](https://soylentnews.org/article.pl?sid=26%2F12%2F11%2F0437247)
 
 - [Maryland Declares Emergency Amid Cyberattack On Unemployment Systems](https://yro.slashdot.org/story/26/12/11/2313208/maryland-declares-emergency-amid-cyberattack-on-unemployment-systems)
 
-- [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) ([comments](https://news.ycombinator.com/item?id=50867581))
-
 ## Hardware & Computing
 
-- [Advent of NT 4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html) ([comments](https://lobste.rs/s/rqretg/advent_nt_4))
+- [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/) ([comments](https://news.ycombinator.com/item?id=50869674))
 
-- [Introducing Powercore | Tesla Megapack](https://www.youtube.com/watch?v=ttP8a-bwyMs) ([comments](https://news.ycombinator.com/item?id=50868312))
+- [Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux) ([comments](https://news.ycombinator.com/item?id=50869295))
 
-- [Can Google's New 'Intelligent Eyewear' Beat Meta's Smartglasses?](https://tech.slashdot.org/story/26/12/12/0711236/can-googles-new-intelligent-eyewear-beat-metas-smartglasses)
-
-- [An offline computer fed through a webcam data diode](https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html) ([comments](https://lobste.rs/s/3uabp6/offline_computer_fed_through_webcam_data))
+- [Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://github.com/tuct/alpstuga-esphome) ([comments](https://news.ycombinator.com/item?id=50868134))
 
 - [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time) ([comments](https://news.ycombinator.com/item?id=50867684))
 
-- [Inside the Intel 8087 Chip: Logarithm Algorithms](https://soylentnews.org/article.pl?sid=26%2F12%2F08%2F2348205)
-
 ## Space & Science
+
+- [Firing Harpoons on the Moon's Far Side Could Build a Giant Radio Telescope](https://science.slashdot.org/story/26/12/12/2314224/firing-harpoons-on-the-moons-far-side-could-build-a-giant-radio-telescope)
 
 - [NASA's Mars Odyssey Orbiter Runs Out Of Fuel After 25 Years](https://soylentnews.org/article.pl?sid=26%2F12%2F12%2F0256206)
 
-- [Fusion Reactor In China Sets Plasma Stability Record of 3 Hours](https://hardware.slashdot.org/story/26/12/12/026219/fusion-reactor-in-china-sets-plasma-stability-record-of-3-hours)
-
 - [Voyager 1 Is Sending Data Back to Earth Again](https://science.slashdot.org/story/26/12/11/1729249/voyager-1-is-sending-data-back-to-earth-again)
 
-- [Southern Ocean nears ominous shell-dissolving threshold](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold) ([comments](https://news.ycombinator.com/item?id=50866496))
+- [Here's What We Know About China's Recent Test Of A Space Weapon](https://soylentnews.org/article.pl?sid=26%2F12%2F11%2F0430224)
 
 ## Software Development & Open Source
 
-- [Since 'AI-First' Promise, Duolingo Stock Plummets 68%. Investors Sue.](https://tech.slashdot.org/story/26/12/12/0554208/since-ai-first-promise-duolingo-stock-plummets-68-investors-sue)
+- [A Proof Annotation Language for C#](https://risemsr.github.io/blog/2026-12-12-palcs/) ([comments](https://lobste.rs/s/qaesxs/proof_annotation_language_for_c))
 
-- [Show HN: OiaPeda, a tiny junkbox on your home WiFi](https://github.com/victorcarrico/oiapeda) ([comments](https://news.ycombinator.com/item?id=50868442))
+- [microecta: A lightweight library for enumerative program synthesis](https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/) ([comments](https://lobste.rs/s/kyod9r/microecta_lightweight_library_for))
 
-- [We can do better than realloc](https://belkadan.com/blog/2026/12/realloc/) ([comments](https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc))
-
-- [How I compute: an opinionated nerd post for computer nerds](https://carette.xyz/posts/how_do_i_compute/) ([comments](https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for))
-
-- [EmacsConf 2026](https://www.emacsconf.org/2026/) ([comments](https://lobste.rs/s/ocmtxq/emacsconf_2026))
-
-- [Fi.net is a P2P messenger of new gen](https://github.com/ficecompany/finet) ([comments](https://news.ycombinator.com/item?id=50868034))
-
-- [Show HN: Hacker News Power Tools](https://veeragoni.github.io/hackernews-powertools/) ([comments](https://news.ycombinator.com/item?id=50867755))
+- [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/) ([comments](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl))
 
 - [Miser: an economical Common Lisp](https://www.stylewarning.com/posts/miser/) ([comments](https://lobste.rs/s/ya5mq2/miser_economical_common_lisp))
-
-- [Software archaeology: a hard-coded check for Hyperterminal in WinExec](http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/) ([comments](https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check))
-
-- [Common Lisp data structures](https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/) ([comments](https://lobste.rs/s/3pawso/common_lisp_data_structures))
-
-- [Discord Rolls Out Rust-Based Client With Lower RAM and CPU Usage](https://games.slashdot.org/story/26/12/11/2258242/discord-rolls-out-rust-based-client-with-lower-ram-and-cpu-usage)
