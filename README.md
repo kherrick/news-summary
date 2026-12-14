@@ -2,78 +2,102 @@
 
 ## AI & Technology
 
+- [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com/) ([comments](https://news.ycombinator.com/item?id=50891739))
+
+- [Anthropic CEO Dario Amodei Says 'We Don't Know How' AI Models Work, But Believes It's Safer Than Predicted](https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted)
+
 - [Airbus's AI Plan B](https://soylentnews.org/article.pl?sid=26%2F12%2F13%2F1514253)
-
-- [US Senator Says Google is Forcing AI Products On School, Urges Monopoly Investigation](https://news.slashdot.org/story/26/12/13/2123219/us-senator-says-google-is-forcing-ai-products-on-school-urges-monopoly-investigation)
-
-- [Bild AI (YC W25) Is a Founding Product Engineer](https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036) ([comments](https://news.ycombinator.com/item?id=50881178))
-
-- [Survey Finds 92% of Web Developers Now Use AI](https://developers.slashdot.org/story/26/12/13/0721228/survey-finds-92-of-web-developers-now-use-ai)
-
-## Privacy, Security & Regulation
 
 - [Thieves Steal Thousands Of Payment Cards And Their CVVs In Agentic Attack On Payment Platforms](https://soylentnews.org/article.pl?sid=26%2F12%2F13%2F0152231)
 
-- [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/) ([comments](https://news.ycombinator.com/item?id=50883376))
+- [Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch](https://www.mjanssen.nl/devbeacon/) ([comments](https://news.ycombinator.com/item?id=50891117))
 
-- [Amid Encryption Fears, America Announces New Export Restrictions on Quantum-Related Tech](https://it.slashdot.org/story/26/12/13/2239233/amid-encryption-fears-america-announces-new-export-restrictions-on-quantum-related-tech)
+- [US Senator Says Google is Forcing AI Products On School, Urges Monopoly Investigation](https://news.slashdot.org/story/26/12/13/2123219/us-senator-says-google-is-forcing-ai-products-on-school-urges-monopoly-investigation)
+
+- [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
 
 ## Hardware & Computing
 
-- [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641) ([comments](https://news.ycombinator.com/item?id=50888073))
-
 - [Voyager 1 Resumes Talking To Engineers After A Computer Reset](https://soylentnews.org/article.pl?sid=26%2F12%2F13%2F1511257)
 
-- [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html) ([comments](https://news.ycombinator.com/item?id=50883499))
+- [Microsoft Has Broken Its Own Cloud Again - This Time Azure Storage, And a Dozen Downstream Services](https://slashdot.org/story/26/12/14/0244215/microsoft-has-broken-its-own-cloud-again---this-time-azure-storage-and-a-dozen-downstream-services)
 
-- [Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026](https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/) ([comments](https://news.ycombinator.com/item?id=50880582))
+- [Ayar And MediaTek Say TSMC Is All Ready To Start Cranking Out Next-Gen Optical Engines](https://soylentnews.org/article.pl?sid=26%2F12%2F13%2F0148251)
 
-- [Setting the DHCP DNS server on a Funbox (SoftAtHome) router](https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router) ([comments](https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox))
-
-- [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) ([comments](https://news.ycombinator.com/item?id=50880229))
-
-- [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/) ([comments](https://news.ycombinator.com/item?id=50879762))
-
-## Software Development & Open Source
-
-- [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org/) ([comments](https://news.ycombinator.com/item?id=50885546))
-
-- [goboscript is a text-based programming language that compiles to Scratch](https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html) ([comments](https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming))
-
-- [KDE And GNOME Now Have Their Own Linux Distros. Should Ubuntu Be Worried?](https://tech.slashdot.org/story/26/12/14/0135225/kde-and-gnome-now-have-their-own-linux-distros-should-ubuntu-be-worried)
+- [Analyzing the Buildkite incident on Nov 11, 2026](https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/) ([comments](https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11))
 
 - [Starting WireGuard Interfaces Automatically with Launchd on macOS](https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/) ([comments](https://lobste.rs/s/33opn4/starting_wireguard_interfaces))
 
-- [Is xsync.Map Still Worth It After Go's sync.Map Rewrite?](https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite) ([comments](https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync))
+- [Android Auto Begins Rolling Out New Look, Light Theme (with Toggle)](https://tech.slashdot.org/story/26/12/13/0941227/android-auto-begins-rolling-out-new-look-light-theme-with-toggle)
 
-- [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/) ([comments](https://lobste.rs/s/y0zb5t/rust_needs_decentralize))
+- [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/) ([comments](https://news.ycombinator.com/item?id=50890715))
 
-- [Firefox 162 Is Out, Fulfills a 13-year-old Feature Request](https://news.slashdot.org/story/26/12/13/1949217/firefox-162-is-out-fulfills-a-13-year-old-feature-request)
+## Software Development & Open Source
 
-- [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns) ([comments](https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing))
+- [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/) ([comments](https://news.ycombinator.com/item?id=50891531))
 
-## Culture, Society & Mobility
+- [Let's Code Like It's 1995](https://www.htmhell.dev/adventcalendar/2026/11/) ([comments](https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995))
 
-- [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html) ([comments](https://news.ycombinator.com/item?id=50888384))
+- [goboscript is a text-based programming language that compiles to Scratch](https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html) ([comments](https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming))
+
+- [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/) ([comments](https://lobste.rs/s/byrvks/language_for_nobody))
+
+## Privacy, Security & Regulation
+
+- [The case of the linear key: allkeysgenerator](https://dram.page/p/allkeysgenerator-weak/) ([comments](https://lobste.rs/s/4vfj8w/case_linear_key_allkeysgenerator))
 
 - [Big Outage Disrupts Instagram, Facebook And WhatsApp](https://tech.slashdot.org/story/26/12/14/0726219/big-outage-disrupts-instagram-facebook-and-whatsapp)
 
+- [Amid Encryption Fears, America Announces New Export Restrictions on Quantum-Related Tech](https://it.slashdot.org/story/26/12/13/2239233/amid-encryption-fears-america-announces-new-export-restrictions-on-quantum-related-tech)
+
+- [European Digital Sovereignty Push Boosts LibreOffice](https://soylentnews.org/article.pl?sid=26%2F12%2F12%2F2053220)
+
+- [Force People to Form Models](https://bugsingrass.substack.com/p/some-things-i-noticed-taing) ([comments](https://news.ycombinator.com/item?id=50890881))
+
+## Culture, Society & Mobility
+
+- [What are you doing this week?](https://lobste.rs/s/mksrel/what_are_you_doing_this_week)
+
+- [Algorithmic Wage Experiments Destabilize Nursing](https://ainowinstitute.org/publications/research/same-gig-different-pay) ([comments](https://news.ycombinator.com/item?id=50891230))
+
+- [No home](https://ethanmarcotte.com/wrote/no-home/) ([comments](https://lobste.rs/s/ov9kqg/no_home))
+
+- [Are The Bitcoin Faithful Losing Their Religion and Cashing Out?](https://slashdot.org/story/26/12/14/0328244/are-the-bitcoin-faithful-losing-their-religion-and-cashing-out)
+
 - [Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died](https://soylentnews.org/article.pl?sid=26%2F12%2F14%2F022259)
+
+- [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14) ([comments](https://news.ycombinator.com/item?id=50891222))
+
+- [Show HN: Pomar – Small, fast compiling, system programming language](https://bbodi.github.io/pomarlang/) ([comments](https://news.ycombinator.com/item?id=50891170))
+
+- [Optimizing Top-K Per Group Queries in Apache DataFusion](https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/) ([comments](https://lobste.rs/s/y2qd5m/optimizing_top_k_per_group_queries_apache))
+
+- [KDE And GNOME Now Have Their Own Linux Distros. Should Ubuntu Be Worried?](https://tech.slashdot.org/story/26/12/14/0135225/kde-and-gnome-now-have-their-own-linux-distros-should-ubuntu-be-worried)
+
+- [horb of the mivvel](https://dn42.burble.com/additional/horb/) ([comments](https://lobste.rs/s/bbxemn/horb_mivvel))
 
 - [GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal](https://games.slashdot.org/story/26/12/13/2318232/gta-6-devs-explain-why-they-voted-against-rockstar-union-deal)
 
 - [Growing Moon and Mars Food](https://soylentnews.org/article.pl?sid=26%2F12%2F13%2F0143211)
 
-- [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md) ([comments](https://news.ycombinator.com/item?id=50881180))
+- [Poor man’s dynamic derivations](https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations) ([comments](https://lobste.rs/s/6enx6f/poor_man_s_dynamic_derivations))
 
-- [European Digital Sovereignty Push Boosts LibreOffice](https://soylentnews.org/article.pl?sid=26%2F12%2F12%2F2053220)
+- [Eric Schmidt Bought A Nearly Bankrupt Rocket Company—Now It Has A $7 Billion Backlog](https://soylentnews.org/article.pl?sid=26%2F12%2F12%2F2050248)
+
+- [Firefox 162 Is Out, Fulfills a 13-year-old Feature Request](https://news.slashdot.org/story/26/12/13/1949217/firefox-162-is-out-fulfills-a-13-year-old-feature-request)
 
 - [The US Needs Rare Earth Minerals. This Startup Has A Cleaner Way To Get Them.](https://soylentnews.org/article.pl?sid=26%2F12%2F12%2F0325207)
 
 - [France Plans to Build 14 New Nuclear Reactors](https://hardware.slashdot.org/story/26/12/13/0340205/france-plans-to-build-14-new-nuclear-reactors)
 
-- [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
-
-- [Android Auto Begins Rolling Out New Look, Light Theme (with Toggle)](https://tech.slashdot.org/story/26/12/13/0941227/android-auto-begins-rolling-out-new-look-light-theme-with-toggle)
-
 - [US Government Loosens Block On Wind Power Approvals](https://soylentnews.org/politics/article.pl?sid=26%2F12%2F12%2F0320259)
+
+- [Fertility and the iPhone](https://soylentnews.org/article.pl?sid=26%2F12%2F12%2F0315247)
+
+## More Highlights
+
+- [If Lisp and C made a super-baby](https://x2c-lang.dev/) ([comments](https://news.ycombinator.com/item?id=50891104))
+
+- [The Abdication](https://svgraves.com/essays/the-abdication/) ([comments](https://news.ycombinator.com/item?id=50890845))
+
+- [Show HN: P3dK – a 3D-printing workbench that runs in the browser](https://p3dk.com/) ([comments](https://news.ycombinator.com/item?id=50890802))
