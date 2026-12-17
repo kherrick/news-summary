@@ -2,25 +2,23 @@
 
 ## AI & Technology
 
+- [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
+
 - [Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop](https://tech.slashdot.org/story/26/12/17/0710250/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop)
 
 - [AI May Have Become Dangerously Radioactive, Microsoft President Warns](https://soylentnews.org/article.pl?sid=26%2F12%2F16%2F0510217)
 
-- [States Sue AI Companies Over 'Catastrophic' Risks](https://yro.slashdot.org/story/26/12/16/205239/states-sue-ai-companies-over-catastrophic-risks)
-
-- [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) ([comments](https://news.ycombinator.com/item?id=50927560))
+- [Google To Let Schools Opt Out of AI Mode](https://yro.slashdot.org/story/26/12/16/1710234/google-to-let-schools-opt-out-of-ai-mode)
 
 - [Agents Used 24X More Tokens Than Us In 2026 – And 9 Other ‘State Of AI’ Findings](https://soylentnews.org/article.pl?sid=26%2F12%2F14%2F1027208)
 
-- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) ([comments](https://news.ycombinator.com/item?id=50925298))
-
 - [Google Unveils Gemini Titanium, a Cybersecurity AI Model That Found More Than 100 Critical Vulnerabilities In 48 Hours](https://tech.slashdot.org/story/26/12/16/1656251/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours)
 
-- [AI Discovers Possible Errors Or Fraud In Hundreds of Science Papers](https://science.slashdot.org/story/26/12/16/0117251/ai-discovers-possible-errors-or-fraud-in-hundreds-of-science-papers)
-
-- [OpenAI Solves Beal's Conjecture, the $1 Million Math Prize Problem](https://science.slashdot.org/story/26/12/16/018248/openai-solves-beals-conjecture-the-1-million-math-prize-problem)
-
 ## Privacy, Security & Regulation
+
+- [Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?](https://news.ycombinator.com/item?id=50933620)
+
+- [VPN Provider Windscribe Leaves Canada Due to Passage of Controversial Law](https://news.slashdot.org/story/26/12/17/0730241/vpn-provider-windscribe-leaves-canada-due-to-passage-of-controversial-law)
 
 - [WhatsApp Adds Scam Alert Feature To Detect And Stop Suspicious Chats](https://soylentnews.org/article.pl?sid=26%2F12%2F16%2F0513229)
 
@@ -30,17 +28,19 @@
 
 ## Hardware & Computing
 
-- [Detailed View of iOS Storage, including System Data](https://sebastian.io/blog/tracking-ios-storage-system-data) ([comments](https://lobste.rs/s/u5yevo/detailed_view_ios_storage_including))
+- [LSX - the first UNIX on a Microprocessor](https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor) ([comments](https://lobste.rs/s/gbk6vu/lsx_first_unix_on_microprocessor))
+
+- [The case of the bug that caused network cards to catch fire](https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/) ([comments](https://news.ycombinator.com/item?id=50932698))
 
 - [Samsung Takes A Chill Bill: $14.5 Billion For Datacenter Cooling Outfit Modexus](https://soylentnews.org/article.pl?sid=26%2F12%2F16%2F0512224)
 
-- [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) ([comments](https://news.ycombinator.com/item?id=50928992))
-
 - [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/) ([comments](https://lobste.rs/s/z7biov/exploring_cpu_caches))
+
+- [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) ([comments](https://news.ycombinator.com/item?id=50928992))
 
 - [Apple Announces $8.5 Billion Deal With Micron For Memory](https://hardware.slashdot.org/story/26/12/16/1824239/apple-announces-85-billion-deal-with-micron-for-memory)
 
-- [Own Your Phone](https://www.ownyourphone.org/) ([comments](https://news.ycombinator.com/item?id=50925154))
+- [Termina: a lightweight Warp-style terminal](https://lyra-website.avrame.workers.dev/blog/termina/) ([comments](https://lobste.rs/s/nn74rz/termina_lightweight_warp_style_terminal))
 
 ## Space & Science
 
@@ -48,16 +48,30 @@
 
 - [Chernobyl Fungus Eats Radioactivity?](https://soylentnews.org/article.pl?sid=26%2F12%2F16%2F057253)
 
-- [CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades) ([comments](https://news.ycombinator.com/item?id=50927987))
-
-- [Rotor Sailing Large Cargo Ships](https://soylentnews.org/article.pl?sid=26%2F12%2F14%2F026240)
-
 ## Software Development & Open Source
+
+- [How and when to guix pull like a pro](https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html) ([comments](https://lobste.rs/s/e3jb0f/how_when_guix_pull_like_pro))
 
 - [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) ([comments](https://news.ycombinator.com/item?id=50928210))
 
-- [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php#2026-12-16-1) ([comments](https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release))
-
-- [X.Org Server 26.1 Released (First Major In Five Years)](https://www.phoronix.com/news/X.Org-Server-26.1) ([comments](https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five))
+- [MariaDB Post-Auth RCE](https://brosu.dev/posts/mariadb-postauth-rce/) ([comments](https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce))
 
 - [Faster Program Loading on Linux](https://arxiv.org/abs/2612.23814) ([comments](https://lobste.rs/s/csoobw/faster_program_loading_on_linux))
+
+## Culture, Society & Mobility
+
+- [Congress Passes Legislation Protecting Independence of Library of Congress while Ceding Authorit](https://soylentnews.org/article.pl?sid=26%2F12%2F17%2F0220204)
+
+- [Cutting Power To Data Centers May Be Only Way To Prevent Rolling Outages In Summer](https://hardware.slashdot.org/story/26/12/16/2339231/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer)
+
+- [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture) ([comments](https://news.ycombinator.com/item?id=50932572))
+
+- [Apple Scales Back Vision Pro Availability as Employees Say It 'Feels Like a Dead Product'](https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product)
+
+- [The end of Anna's Archive](https://annas-archive.gl/) ([comments](https://lobste.rs/s/mpr6jg/end_anna_s_archive))
+
+- [Memory Price Relief Could Arrive In Early 2027 As Device Demand Slumps](https://soylentnews.org/article.pl?sid=26%2F12%2F15%2F157217)
+
+- [Society vs Social Control Media: Making Threats is a Weaker Position](https://soylentnews.org/article.pl?sid=26%2F12%2F15%2F1454204)
+
+- [Anna's Archive Shuts Down](https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down)
