@@ -2,66 +2,62 @@
 
 ## AI & Technology
 
-- [Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries](https://science.slashdot.org/story/26/12/17/2258235/anthropic-offers-100-million-to-test-tens-of-thousands-of-potential-ai-generated-biology-discoveries)
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) ([comments](https://news.ycombinator.com/item?id=50947421))
 
-- [Anthropic Forbids Claude From Being Used to Conjure Hostile Math](https://soylentnews.org/article.pl?sid=26%2F12%2F17%2F0229243)
+- ['When Claude Still Meant Shannon and User IDs Were Small'](https://tech.slashdot.org/story/26/12/17/1750259/when-claude-still-meant-shannon-and-user-ids-were-small)
+
+- [Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries](https://science.slashdot.org/story/26/12/17/2258235/anthropic-offers-100-million-to-test-tens-of-thousands-of-potential-ai-generated-biology-discoveries)
 
 - [AI May Have Become Dangerously Radioactive, Microsoft President Warns](https://soylentnews.org/article.pl?sid=26%2F12%2F16%2F0510217)
 
-- [Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop](https://tech.slashdot.org/story/26/12/17/0710250/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop)
+- [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519) ([comments](https://news.ycombinator.com/item?id=50942629))
 
 ## Privacy, Security & Regulation
 
-- [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424) ([comments](https://news.ycombinator.com/item?id=50946331))
+- [Security Through Obscurity is Over: All Software Must Now be Open Source](https://soylentnews.org/article.pl?sid=26%2F12%2F17%2F1748211)
+
+- [Enforcing causally-ordered message delivery on the sender’s side](https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/) ([comments](https://lobste.rs/s/kmf9sr/enforcing_causally_ordered_message))
 
 - [Go, 256-bit ECC, and Post-Quantum Cryptography](https://go.dev/blog/go-256ecc-pqc) ([comments](https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography))
+
+- [Microsoft: Users May Need To Reinstall Windows To Fix Update Failures](https://tech.slashdot.org/story/26/12/17/2039224/microsoft-users-may-need-to-reinstall-windows-to-fix-update-failures)
+
+- [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424) ([comments](https://news.ycombinator.com/item?id=50946331))
+
+- [macOS securityd hands the System keychain master key to any process](https://seriot.ch/security/macos_securityd_system.html) ([comments](https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain))
 
 - [WhatsApp Adds Scam Alert Feature To Detect And Stop Suspicious Chats](https://soylentnews.org/article.pl?sid=26%2F12%2F16%2F0513229)
 
 - [Canada's New Surveillance Law Creates the Very Threat Its Government Warns About](https://news.slashdot.org/story/26/12/17/1855227/canadas-new-surveillance-law-creates-the-very-threat-its-government-warns-about)
 
-- [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) ([comments](https://news.ycombinator.com/item?id=50939439))
-
-- [VPN Provider Windscribe Leaves Canada Due to Passage of Controversial Law](https://news.slashdot.org/story/26/12/17/0730241/vpn-provider-windscribe-leaves-canada-due-to-passage-of-controversial-law)
+- [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026) ([comments](https://lobste.rs/s/ww4um6/technical_analysis_november_2026))
 
 ## Hardware & Computing
+
+- [Making a tiny FPGA + MCU SoM](https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html) ([comments](https://lobste.rs/s/dvpzf1/making_tiny_fpga_mcu_som))
+
+- [Talon Gets its Claws Into Royal Navy's Carrier Drone Trials](https://soylentnews.org/article.pl?sid=26%2F12%2F17%2F0233214)
+
+- [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic) ([comments](https://news.ycombinator.com/item?id=50946994))
+
+- [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/) ([comments](https://news.ycombinator.com/item?id=50946561))
+
+- [Study Finds Some Car Fonts Can Slow Driver Response Times By 18%](https://tech.slashdot.org/story/26/12/17/2030211/study-finds-some-car-fonts-can-slow-driver-response-times-by-18)
+
+- [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort) ([comments](https://news.ycombinator.com/item?id=50946046))
 
 - [Samsung Takes A Chill Bill: $14.5 Billion For Datacenter Cooling Outfit Modexus](https://soylentnews.org/article.pl?sid=26%2F12%2F16%2F0512224)
 
 - [California Police Chase Uncovers More Than $200 Million Worth of Stolen Nvidia Chips](https://yro.slashdot.org/story/26/12/17/1727259/california-police-chase-uncovers-more-than-200-million-worth-of-stolen-nvidia-chips)
 
-- [Chernobyl Fungus Eats Radioactivity?](https://soylentnews.org/article.pl?sid=26%2F12%2F16%2F057253)
-
-- [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/) ([comments](https://lobste.rs/s/kzymf0/mojo_v1_3_0))
-
-- [Rendering mermaid diagrams with Lustre](https://blog.kacaii.dev/3n46vsd6u3k2t) ([comments](https://lobste.rs/s/6hs1qz/rendering_mermaid_diagrams_with_lustre))
-
 - [LG TV Firmware Suggests Performance Tuned For Reviews Site, Not Real-Life Content](https://entertainment.slashdot.org/story/26/12/17/0745210/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content)
 
 ## Software Development & Open Source
 
-- [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed) ([comments](https://news.ycombinator.com/item?id=50944081))
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) ([comments](https://news.ycombinator.com/item?id=50947359))
 
-- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/) ([comments](https://news.ycombinator.com/item?id=50943885))
+- [The Hacker News community in your city](https://meet.hn/) ([comments](https://news.ycombinator.com/item?id=50947153))
 
-- [macOS securityd hands the System keychain master key to any process](https://seriot.ch/security/macos_securityd_system.html) ([comments](https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain))
+- [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/) ([comments](https://lobste.rs/s/kzymf0/mojo_v1_3_0))
 
-- [Offpunk, an offline-first command-line browser](https://offpunk.net/index.html) ([comments](https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line))
-
-- [Show HN: Whiteboard (YC W26) – code review for the 10k-line PR](https://whiteboard.build/) ([comments](https://news.ycombinator.com/item?id=50941287))
-
-- [Former VirtualBox Developers Looking At Creating A Fork](https://www.phoronix.com/news/VirtualBox-Fork-Likely) ([comments](https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at))
-
-## Culture, Society & Mobility
-
-- [US Population Grows At Lowest Rate In History, Census Numbers Show](https://news.slashdot.org/story/26/12/17/1740259/us-population-grows-at-lowest-rate-in-history-census-numbers-show)
-
-- [Congress Passes Law To Bring Back Supersonic Jets Over US Lands](https://soylentnews.org/article.pl?sid=26%2F12%2F17%2F1744256)
-
-- [Renovate celebrates its 10th anniversary](https://www.mend.io/blog/mend-renovate-10th-anniversary/) ([comments](https://lobste.rs/s/u1kntt/renovate_celebrates_its_10th))
-
-- [5 years and 100Gb of offline web browsing](https://ploum.net/2026-12-17-5years-offpunk.html) ([comments](https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing))
-
-- [Society vs Social Control Media: Making Threats is a Weaker Position](https://soylentnews.org/article.pl?sid=26%2F12%2F15%2F1454204)
-
-- [Distracted by Too Much Gaming](https://soylentnews.org/article.pl?sid=26%2F12%2F14%2F1343224)
+- [Rendering mermaid diagrams with Lustre](https://blog.kacaii.dev/3n46vsd6u3k2t) ([comments](https://lobste.rs/s/6hs1qz/rendering_mermaid_diagrams_with_lustre))
