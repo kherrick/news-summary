@@ -2,43 +2,39 @@
 
 ## AI & Technology
 
-- [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages) ([comments](https://news.ycombinator.com/item?id=50982994))
+- [Unexpected goal drift during use of an internal model outside its approved safety case](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) ([comments](https://lobste.rs/s/zorod5/unexpected_goal_drift_during_use))
+
+- [AI Vultures Devour Remains of Bankrupt Companies and Feast on Employee Data](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F1854239)
+
+- [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923) ([comments](https://news.ycombinator.com/item?id=50984921))
+
+- [The US Senate Just Passed Sweeping AI Chip Export Controls, Setting Up House Vote](https://hardware.slashdot.org/story/26/12/20/202244/the-us-senate-just-passed-sweeping-ai-chip-export-controls-setting-up-house-vote)
 
 - [IOS Begins Hiding Google's Invisible Watermark In AI-edited Photos](https://apple.slashdot.org/story/26/12/20/2334241/ios-begins-hiding-googles-invisible-watermark-in-ai-edited-photos)
 
-- [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) ([comments](https://news.ycombinator.com/item?id=50982847))
+- [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) ([comments](https://news.ycombinator.com/item?id=50984235))
 
-- [Dune Director, Actor Criticize AI as 'Dunesday' Smashes Box Office Records](https://entertainment.slashdot.org/story/26/12/20/2150221/dune-director-actor-criticize-ai-as-dunesday-smashes-box-office-records)
+- [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/) ([comments](https://news.ycombinator.com/item?id=50984133))
 
-- [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/) ([comments](https://news.ycombinator.com/item?id=50981693))
+- [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) ([comments](https://news.ycombinator.com/item?id=50984048))
 
-- [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) ([comments](https://news.ycombinator.com/item?id=50980867))
-
-- [Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593) ([comments](https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks))
-
-- ['I'm Resigning from Google DeepMind. We Must Slow AI Development - Now'](https://tech.slashdot.org/story/26/12/20/0456256/im-resigning-from-google-deepmind-we-must-slow-ai-development---now)
-
-## Privacy, Security & Regulation
-
-- [NemesIIS Worm Comes Alive, Hunts and Infects Unpatched Microsoft IIS Servers](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F0122239)
-
-- [US Congress Renews Warrantless Wiretap Law - For Six Months](https://news.slashdot.org/story/26/12/20/1823222/us-congress-renews-warrantless-wiretap-law---for-six-months)
-
-- [Cisco Says Belgian Copyright Law is Offside and Has Pulled OpenDNS](https://soylentnews.org/article.pl?sid=26%2F12%2F18%2F003210)
-
-- [Microsoft Tops List of 2026's Biggest Outages](https://slashdot.org/story/26/12/20/0323257/microsoft-tops-list-of-2026s-biggest-outages)
+- [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) ([comments](https://news.ycombinator.com/item?id=50983657))
 
 ## Hardware & Computing
 
-- [We have protobuf at home](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/) ([comments](https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home))
+- [yubikey-agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/) ([comments](https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh))
 
-- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug) ([comments](https://lobste.rs/s/prxzq7/17_year_old_macos_bug))
+- [NemesIIS Worm Comes Alive, Hunts and Infects Unpatched Microsoft IIS Servers](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F0122239)
 
-- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs) ([comments](https://news.ycombinator.com/item?id=50979897))
+- [UK Nuclear Fusion Agency Pulls Plug on Microsoft Services After Cyberattack](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F0119241)
+
+- [Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593) ([comments](https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks))
+
+- [A 'Dirty' 8-year-old Linux Bug Just Got a Working Root Exploit](https://linux.slashdot.org/story/26/12/20/0852220/a-dirty-8-year-old-linux-bug-just-got-a-working-root-exploit)
 
 - [First Radial Plate Manufactured For Proxima Stellarator Fusion Power Plant](https://hardware.slashdot.org/story/26/12/20/0643233/first-radial-plate-manufactured-for-proxima-stellarator-fusion-power-plant)
 
-- [Ruby 4.1 Is the Most Memory Efficient Version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/) ([comments](https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version))
+- [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages) ([comments](https://news.ycombinator.com/item?id=50982994))
 
 ## Space & Science
 
@@ -48,10 +44,36 @@
 
 - [How I made a custom game engine and released my first indie game](https://www.youtube.com/watch?v=vgLJN18-FWI) ([comments](https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my))
 
-- [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka) ([comments](https://news.ycombinator.com/item?id=50981562))
+- [We have protobuf at home](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/) ([comments](https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home))
 
-- [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/) ([comments](https://news.ycombinator.com/item?id=50979538))
+- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug) ([comments](https://lobste.rs/s/prxzq7/17_year_old_macos_bug))
+
+- [Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)](https://news.ycombinator.com/item?id=50983558)
+
+- [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly](http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html) ([comments](https://lobste.rs/s/7worav/tomy_tutor_transfer_bitbanged_serial))
+
+## Culture, Society & Mobility
+
+- [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661) ([comments](https://news.ycombinator.com/item?id=50984976))
+
+- [Dune Director, Actor Criticize AI as 'Dunesday' Smashes Box Office Records](https://entertainment.slashdot.org/story/26/12/20/2150221/dune-director-actor-criticize-ai-as-dunesday-smashes-box-office-records)
+
+- [US Congress Renews Warrantless Wiretap Law - For Six Months](https://news.slashdot.org/story/26/12/20/1823222/us-congress-renews-warrantless-wiretap-law---for-six-months)
+
+- [Vikings on Cuba?](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F0116242)
+
+- [The Hidden Global Market Behind Recycling](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F0113234)
+
+- [Skydance Expands Xbox-Based Productions With 'Halo' Movie, 'Warcraft' TV Show](https://games.slashdot.org/story/26/12/20/042223/skydance-expands-xbox-based-productions-with-halo-movie-warcraft-tv-show)
+
+- [The idea was so cool, I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/) ([comments](https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it))
+
+- [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) ([comments](https://news.ycombinator.com/item?id=50983461))
+
+- [Pwning the Wii: Contentbomb](https://layle.me/posts/contentbomb/) ([comments](https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb))
+
+- [XKCD Comic 'Internet Friends' Raises Question: Has the Internet Lost Its Sense of Community?](https://tech.slashdot.org/story/26/12/20/0815228/xkcd-comic-internet-friends-raises-question-has-the-internet-lost-its-sense-of-community)
+
+- [Cisco Says Belgian Copyright Law is Offside and Has Pulled OpenDNS](https://soylentnews.org/article.pl?sid=26%2F12%2F18%2F003210)
 
 - [Bot Traffic Grew 94% in 2026, Says Cloudflare – but the Internet Isn't Dead Yet](https://soylentnews.org/article.pl?sid=26%2F12%2F18%2F0016208)
-
-- [Eating blueberries increases blood flow to brain regions linked to cognition](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html) ([comments](https://news.ycombinator.com/item?id=50978800))
