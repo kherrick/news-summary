@@ -2,15 +2,27 @@
 
 ## AI & Technology
 
+- [US hospitals are pushing AI. Nurses say it makes everything worse](https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns) ([comments](https://news.ycombinator.com/item?id=51008187))
+
+- [25,000 Nurses Across California On Strike Over Use of AI](https://science.slashdot.org/story/26/12/22/0029227/25000-nurses-across-california-on-strike-over-use-of-ai)
+
 - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf) ([comments](https://lobste.rs/s/azcrgi/ai_programming_languages_theory))
+
+- [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/) ([comments](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives))
 
 - [Meta Launches Muse Network To Let AI Agents Talk to Each Other](https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other)
 
+- [A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model) ([comments](https://news.ycombinator.com/item?id=51005287))
+
 - [Anthropic Debuts Opus 5.6 and Sonnet 5.6 With Controversial Restrictions On AI Research](https://slashdot.org/story/26/12/21/1937241/anthropic-debuts-opus-56-and-sonnet-56-with-controversial-restrictions-on-ai-research)
 
-- [OpenAI Offers Select Firms Access To Powerful Internal AI Models](https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models)
+- [Microsoft CEO Warns AI Could Pose a 'Permanent Tax' On Businesses Defending Against Cyberattacks](https://it.slashdot.org/story/26/12/21/1719231/microsoft-ceo-warns-ai-could-pose-a-permanent-tax-on-businesses-defending-against-cyberattacks)
 
-- [Why a Former Google AI Researcher Thinks Slower Development Could Help Keep AI Safe](https://tech.slashdot.org/story/26/12/21/0049214/why-a-former-google-ai-researcher-thinks-slower-development-could-help-keep-ai-safe)
+- [AI Vultures Devour Remains of Bankrupt Companies and Feast on Employee Data](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F1854239)
+
+- [Meta's Muse Will Use AI Convos For Ads](https://slashdot.org/story/26/12/21/1649244/metas-muse-will-use-ai-convos-for-ads)
+
+- [OpenAI Offers Select Firms Access To Powerful Internal AI Models](https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models)
 
 ## Privacy, Security & Regulation
 
@@ -18,19 +30,23 @@
 
 - [Never-Before-Seen Cyberweapon Used in US Water System Attacks](https://soylentnews.org/article.pl?sid=26%2F12%2F21%2F0210210)
 
-- [Microsoft CEO Warns AI Could Pose a 'Permanent Tax' On Businesses Defending Against Cyberattacks](https://it.slashdot.org/story/26/12/21/1719231/microsoft-ceo-warns-ai-could-pose-a-permanent-tax-on-businesses-defending-against-cyberattacks)
-
 - [Flock To Delete Records That Show What Cops Use Flock For](https://yro.slashdot.org/story/26/12/21/1737255/flock-to-delete-records-that-show-what-cops-use-flock-for)
 
 - [NemesIIS Worm Comes Alive, Hunts and Infects Unpatched Microsoft IIS Servers](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F0122239)
 
-- [UK Nuclear Fusion Agency Pulls Plug on Microsoft Services After Cyberattack](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F0119241)
-
 ## Hardware & Computing
+
+- [A working Seiko 7009 mechanical watch in Elm and CAD](https://arkham.github.io/seiko-7009/) ([comments](https://lobste.rs/s/yubnzo/working_seiko_7009_mechanical_watch_elm))
+
+- [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/) ([comments](https://news.ycombinator.com/item?id=51006486))
+
+- [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/) ([comments](https://news.ycombinator.com/item?id=51005157))
 
 - [Custom AI Chips Could Teach Broadcom's Customers to Cut It Out](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F192236)
 
 - [C Appreciation: curl](https://aartaka.me/curl.html) ([comments](https://lobste.rs/s/m8pr2h/c_appreciation_curl))
+
+- [Zotero 11](https://www.zotero.org/blog/zotero-11/) ([comments](https://news.ycombinator.com/item?id=51002970))
 
 ## Space & Science
 
@@ -40,66 +56,16 @@
 
 ## Software Development & Open Source
 
-- [Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI](https://github.com/AdamBoulton/dacia-api) ([comments](https://news.ycombinator.com/item?id=51004284))
+- [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/) ([comments](https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust))
 
-- [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
+- [Dirigo: A fast and small Clojure HTTP request router engine](https://www.alexvear.com/blog/dirigo/) ([comments](https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request))
+
+- [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/) ([comments](https://news.ycombinator.com/item?id=51006467))
 
 - [rammux: Why We Wrote Our Own TCP Multiplexer](https://metalbear.com/blog/rammux/) ([comments](https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp))
 
-- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
-
-- [More Permissive Assignment Expression Grammar](https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21) ([comments](https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression))
-
-- [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse) ([comments](https://news.ycombinator.com/item?id=51001491))
-
-## Culture, Society & Mobility
-
-- [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/) ([comments](https://news.ycombinator.com/item?id=51004507))
-
-- [The Small Website Discoverability Crisis](https://www.marginalia.nu/log/19-website-discoverability-crisis) ([comments](https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis))
-
-- ['Aliens' and 'Terminator' Actor Lance Henriksen Dies At 86](https://entertainment.slashdot.org/story/26/12/21/1949240/aliens-and-terminator-actor-lance-henriksen-dies-at-86)
-
-- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
-
-- [How to search documents we can’t read](https://confer.to/blog/2026/08/private-ai-document-search/) ([comments](https://lobste.rs/s/qwute8/how_search_documents_we_can_t_read))
-
-- [The Joy of Missing Out](https://luminousmen.com/post/the-joy-of-missing-out/) ([comments](https://lobste.rs/s/givqzm/joy_missing_out))
-
-- [$40M Taxpayer-Funded Grant Awarded to Tesla Gig Factory](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F196201)
-
-- [Capital One to Buy Online Seller Cars.com for $993 Million](https://tech.slashdot.org/story/26/12/21/1712237/capital-one-to-buy-online-seller-carscom-for-993-million)
-
-- [Anthropic Wants to Solve Biology. It Needs Scientists’ Help](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F1327235)
-
-- [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks) ([comments](https://news.ycombinator.com/item?id=51002321))
-
-- [Meta's Muse Will Use AI Convos For Ads](https://slashdot.org/story/26/12/21/1649244/metas-muse-will-use-ai-convos-for-ads)
-
-- [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post) ([comments](https://news.ycombinator.com/item?id=51001954))
-
-- [Apple has a private CSS property to add Liquid Glass effects to web content](https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/) ([comments](https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid))
-
-- [The Death of Flash](https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/) ([comments](https://lobste.rs/s/e5wpnr/death_flash))
-
-- [Vikings on Cuba?](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F0116242)
-
-- [A map of almost 40k places in the US that have been renamed](https://www.beautifulpublicdata.com/places-renamed/) ([comments](https://news.ycombinator.com/item?id=51001011))
-
-## More Highlights
-
-- [Robots Build Solar Farms As US Solar Power Growth Faces Labor Shortage](https://hardware.slashdot.org/story/26/12/22/0222217/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage)
-
-- [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/) ([comments](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives))
-
-- [Google Now Shows Only 3 Search Pages Unless You Sign in](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F1912207)
-
-- [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act) ([comments](https://news.ycombinator.com/item?id=51002999))
-
-- [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
+- [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
 
 - [Curl 2026 unwrapped with graphs](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/) ([comments](https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs))
 
-- [AI Vultures Devour Remains of Bankrupt Companies and Feast on Employee Data](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F1854239)
-
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) ([comments](https://news.ycombinator.com/item?id=51002442))
+- [More Permissive Assignment Expression Grammar](https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21) ([comments](https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression))
