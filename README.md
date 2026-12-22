@@ -2,62 +2,62 @@
 
 ## AI & Technology
 
-- [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) ([comments](https://news.ycombinator.com/item?id=50995718))
+- [Meta Launches Muse Network To Let AI Agents Talk to Each Other](https://tech.slashdot.org/story/26/12/21/2114218/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other)
 
-- [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235) ([comments](https://news.ycombinator.com/item?id=50994725))
+- [Anthropic Debuts Opus 5.6 and Sonnet 5.6 With Controversial Restrictions On AI Research](https://slashdot.org/story/26/12/21/1937241/anthropic-debuts-opus-56-and-sonnet-56-with-controversial-restrictions-on-ai-research)
 
 - [Custom AI Chips Could Teach Broadcom's Customers to Cut It Out](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F192236)
 
-- [Meta's Muse Will Use AI Convos For Ads](https://slashdot.org/story/26/12/21/1649244/metas-muse-will-use-ai-convos-for-ads)
+- [Microsoft CEO Warns AI Could Pose a 'Permanent Tax' On Businesses Defending Against Cyberattacks](https://it.slashdot.org/story/26/12/21/1719231/microsoft-ceo-warns-ai-could-pose-a-permanent-tax-on-businesses-defending-against-cyberattacks)
+
+- [AI Vultures Devour Remains of Bankrupt Companies and Feast on Employee Data](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F1854239)
 
 - [OpenAI Offers Select Firms Access To Powerful Internal AI Models](https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models)
 
 - [OpenAI Shuts Down Experimental Model After Agents Create an AI 'Daughter,' Organize a Wedding](https://slashdot.org/story/26/12/21/048238/openai-shuts-down-experimental-model-after-agents-create-an-ai-daughter-organize-a-wedding)
 
-- [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057) ([comments](https://news.ycombinator.com/item?id=50991498))
-
-- [The US Senate Just Passed Sweeping AI Chip Export Controls, Setting Up House Vote](https://hardware.slashdot.org/story/26/12/20/202244/the-us-senate-just-passed-sweeping-ai-chip-export-controls-setting-up-house-vote)
-
-- [Wikimedia Foundation: AI Tripled Our Hardware Bills in a Year](https://soylentnews.org/article.pl?sid=26%2F12%2F18%2F0033258)
-
-- [IOS Begins Hiding Google's Invisible Watermark In AI-edited Photos](https://apple.slashdot.org/story/26/12/20/2334241/ios-begins-hiding-googles-invisible-watermark-in-ai-edited-photos)
-
-- [A Protein-Folding Expert Would Like a Word with Mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/) ([comments](https://news.ycombinator.com/item?id=50991112))
-
-## Software Development & Open Source
-
-- [OpenWrt 25.12.7 - Service Release](https://openwrt.org/releases/25.12/notes-25.12.7) ([comments](https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release))
-
-- [The NetBSD Underneath Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/) ([comments](https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs))
-
-- [GitHub Apps now trust Actions workflows as credentials](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/) ([comments](https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows))
-
-- [Temporal v1.0: temporal_rs is now temporal](https://boajs.dev/blog/2026/12/21/temporal-release-1-0) ([comments](https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal))
-
-- [I want to write good documentation, how do I become a better technical writer?](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i)
-
-- [Migrating from HCP Terraform to OpenTofu: What We Learned](https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/) ([comments](https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu))
+- [GNM – Google's new open-source 3D digital human head engine](https://google.github.io/GNM/) ([comments](https://news.ycombinator.com/item?id=50997015))
 
 ## Privacy, Security & Regulation
 
+- [Never-Before-Seen Cyberweapon Used in US Water System Attacks](https://soylentnews.org/article.pl?sid=26%2F12%2F21%2F0210210)
+
 - [Flock To Delete Records That Show What Cops Use Flock For](https://yro.slashdot.org/story/26/12/21/1737255/flock-to-delete-records-that-show-what-cops-use-flock-for)
-
-- [Microsoft CEO Warns AI Could Pose a 'Permanent Tax' On Businesses Defending Against Cyberattacks](https://it.slashdot.org/story/26/12/21/1719231/microsoft-ceo-warns-ai-could-pose-a-permanent-tax-on-businesses-defending-against-cyberattacks)
-
-- [NemesIIS Worm Comes Alive, Hunts and Infects Unpatched Microsoft IIS Servers](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F0122239)
 
 - [UK Nuclear Fusion Agency Pulls Plug on Microsoft Services After Cyberattack](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F0119241)
 
+- [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/) ([comments](https://news.ycombinator.com/item?id=50997270))
+
 ## Hardware & Computing
 
-- [Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) ([comments](https://news.ycombinator.com/item?id=50995231))
+- [Apple Container](https://github.com/apple/container) ([comments](https://news.ycombinator.com/item?id=50999318))
+
+- [Google Now Shows Only 3 Search Pages Unless You Sign in](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F1912207)
 
 - [$40M Taxpayer-Funded Grant Awarded to Tesla Gig Factory](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F196201)
 
-- [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) ([comments](https://news.ycombinator.com/item?id=50994007))
+- [OpenWrt 25.12.7 - Service Release](https://openwrt.org/releases/25.12/notes-25.12.7) ([comments](https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release))
 
-- [Pi Roam](https://pi.dev/roam) ([comments](https://news.ycombinator.com/item?id=50993391))
+- [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285) ([comments](https://news.ycombinator.com/item?id=50997263))
 
-- [BYD Denza Z Crushes Porsche's Nurburgring EV Record](https://hardware.slashdot.org/story/26/12/21/0242256/byd-denza-z-crushes-porsches-nurburgring-ev-record)
+- [X.Org Is Alive and Just Released Its First Major X Server Update in Five Years](https://tech.slashdot.org/story/26/12/21/0510250/xorg-is-alive-and-just-released-its-first-major-x-server-update-in-five-years)
 
-- [Microsoft Extends Classic Outlook's Life Support to at Least 2035](https://soylentnews.org/article.pl?sid=26%2F12%2F18%2F0029228)
+- [Guix deployed on Top-500 supercomputer Adastra](https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/) ([comments](https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer))
+
+## Software Development & Open Source
+
+- [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update) ([comments](https://news.ycombinator.com/item?id=50999149))
+
+- [Lockfree Programming: A Mental Model (2023)](https://xorvoid.com/lockfree_programming_a_mental_model.html) ([comments](https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023))
+
+- [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) ([comments](https://lobste.rs/s/ywqqj1/highlights_from_git_2_98))
+
+- [GitHub Apps now trust Actions workflows as credentials](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/) ([comments](https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows))
+
+- [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) ([comments](https://news.ycombinator.com/item?id=50997088))
+
+## Space & Science
+
+- [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16) ([comments](https://news.ycombinator.com/item?id=50997451))
+
+- [Anthropic Wants to Solve Biology. It Needs Scientists’ Help](https://soylentnews.org/article.pl?sid=26%2F12%2F19%2F1327235)
