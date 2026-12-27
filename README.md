@@ -2,51 +2,37 @@
 
 ## AI & Technology
 
-- [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595) ([comments](https://news.ycombinator.com/item?id=51072633))
+- [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html) ([comments](https://news.ycombinator.com/item?id=51074580))
 
-- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) ([comments](https://news.ycombinator.com/item?id=51072023))
+- [Rust's LLM policy doesn't work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/) ([comments](https://news.ycombinator.com/item?id=51074176))
 
-- [China Eliminates Thousands of Higher Education Majors to Focus on AI](https://news.slashdot.org/story/26/12/27/0018234/china-eliminates-thousands-of-higher-education-majors-to-focus-on-ai)
-
-- [Rust’s LLM policy doesn’t work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/) ([comments](https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work))
+- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) ([comments](https://news.ycombinator.com/item?id=51073598))
 
 - [Bizarre Details Released for OpenAI Wedding of Experimental AI Agents](https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents)
 
 - [Anthropic Pledges to Slow Frontier AI Development. But Is It Meaningless?](https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless)
 
-- [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) ([comments](https://news.ycombinator.com/item?id=51070459))
-
-- [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/) ([comments](https://news.ycombinator.com/item?id=51070392))
-
 ## Privacy, Security & Regulation
+
+- [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) ([comments](https://news.ycombinator.com/item?id=51074534))
+
+- [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) ([comments](https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512))
 
 - [Debian Anacron Backdoor Discovered In Recent Security Audit](https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit)
 
 - [What Happens to Your Data When Two Tech Companies Merge?](https://soylentnews.org/article.pl?sid=26%2F12%2F25%2F1535246)
 
-- [Debian's anacron Package Includes Backdoor](https://soylentnews.org/breakingnews/article.pl?sid=26%2F12%2F26%2F1612255)
-
-- [My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)](https://www.ralfj.de/blog/2026/12/22/dnssec.html) ([comments](https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case))
-
 ## Hardware & Computing
+
+- [ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)](https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/) ([comments](https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault))
 
 - [Bleak Short-Term CPU and RAM Prospects](https://soylentnews.org/article.pl?sid=26%2F12%2F25%2F1531256)
 
-- [CLF: A Dependent Logical Framework for Concurrent Computations (2004)](https://www.cs.cmu.edu/~fp/papers/clf04.pdf) ([comments](https://lobste.rs/s/iwtypo/clf_dependent_logical_framework_for))
-
-- [Dither is a programming language for creative coding](https://dither-lang.netlify.app/) ([comments](https://news.ycombinator.com/item?id=51070142))
-
-- [Glibc cbrt is not monotonic](https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic) ([comments](https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic))
-
-- [UK Awards Rolls-Royce £600M To Design Reactor Factories For British And Australian Subs](https://soylentnews.org/article.pl?sid=26%2F12%2F22%2F1942230)
-
-- [How BART works](https://gaissmai.github.io/bart/) ([comments](https://lobste.rs/s/b4uvul/how_bart_works))
-
 ## Space & Science
 
-- [Most Small Near-Earth Asteroids Are Spinning Wildly Fast](https://soylentnews.org/article.pl?sid=26%2F12%2F25%2F1543259)
+- [Will All New Planets Be Discovered With AI?](https://science.slashdot.org/story/26/12/27/0529242/will-all-new-planets-be-discovered-with-ai)
 
-- [NASA Schedules Emergency Spacewalks for Space Station Due to Thermal Issue](https://soylentnews.org/article.pl?sid=26%2F12%2F25%2F1445247)
+- [Most Small Near-Earth Asteroids Are Spinning Wildly Fast](https://soylentnews.org/article.pl?sid=26%2F12%2F25%2F1543259)
 
 - [NASA's Curiosity Mars Rover Sets Record For Longest-operating Surface Mission](https://science.slashdot.org/story/26/12/26/1514230/nasas-curiosity-mars-rover-sets-record-for-longest-operating-surface-mission)
 
@@ -54,8 +40,22 @@
 
 ## Software Development & Open Source
 
+- [\"Goodbye, World!\" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/) ([comments](https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding))
+
+- [Ask HN: What software is made by humans?](https://news.ycombinator.com/item?id=51073954)
+
+- [Endings and Beginnings of Software Development](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/) ([comments](https://lobste.rs/s/tf7snb/endings_beginnings_software))
+
+- [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
+
 - [conflagrate.software](https://conflagrate.software/) ([comments](https://lobste.rs/s/v3eafa/conflagrate_software))
 
-- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) ([comments](https://news.ycombinator.com/item?id=51072336))
+- [Self-study - CMU Intro to Database Systems Project 2 BPlusTree](https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/) ([comments](https://lobste.rs/s/sis64k/self_study_cmu_intro_database_systems))
 
-- [A protocol for malleable software](https://stevekrouse.com/fabric) ([comments](https://lobste.rs/s/qfjprq/protocol_for_malleable_software))
+- [xkcd: Internet Friends](https://soylentnews.org/article.pl?sid=26%2F12%2F25%2F1438247)
+
+- [Asahi Linux Progress Report: Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) ([comments](https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4))
+
+- [CLF: A Dependent Logical Framework for Concurrent Computations (2004)](https://www.cs.cmu.edu/~fp/papers/clf04.pdf) ([comments](https://lobste.rs/s/iwtypo/clf_dependent_logical_framework_for))
+
+- [Former Acorn Bigwig On Taking the BBC Micro to Market](https://hardware.slashdot.org/story/26/12/23/1744222/former-acorn-bigwig-on-taking-the-bbc-micro-to-market)
