@@ -1,59 +1,63 @@
 # [News Summary](https://kherrick.github.io/news-summary/)
 
-## AI & Technology
+## Software Development & Open Source
+
+- [SBCL 2.7.0 Released](https://sbcl.org/news.html#2.7.0) ([comments](https://news.ycombinator.com/item?id=51108402))
 
 - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers) ([comments](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come))
 
-- [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) ([comments](https://lobste.rs/s/gr2lrw/google_says_attacker_copied_gemini_4))
-
-- [\"Avoid Americanisms\": Drowning in AI Complaints, UK Judge Suggests Better Prompts](https://soylentnews.org/article.pl?sid=26%2F12%2F28%2F1435245)
-
-- [AI Agents Complicate the Lives of Human Customer Support Staff](https://slashdot.org/story/26/12/28/1758224/ai-agents-complicate-the-lives-of-human-customer-support-staff)
-
-- [Whistleblower: AI Air Traffic Control System Increases Risk ‘Planes Will Crash Into Other Planes'](https://soylentnews.org/article.pl?sid=26%2F12%2F26%2F1618253)
-
-- [Effective ML Revisited (2011)](https://blog.janestreet.com/effective-ml-revisited/) ([comments](https://lobste.rs/s/rpiohy/effective_ml_revisited_2011))
-
-## Privacy, Security & Regulation
-
-- [PlayStation's Updated Privacy Policy Allows AI Training With No Apparent Opt-Out](https://yro.slashdot.org/story/26/12/29/0033236/playstations-updated-privacy-policy-allows-ai-training-with-no-apparent-opt-out)
-
-- [What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/) ([comments](https://news.ycombinator.com/item?id=51104907))
-
-- [Claude Desktop Quietly Ran Hidden System Checks On Users' PCs](https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs)
-
-- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) ([comments](https://news.ycombinator.com/item?id=51101985))
-
-- [Using Merkle trees as a final line of defense (and a challenge!)](https://blog.magnolia-ca.eu/signer/) ([comments](https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense))
-
-## Hardware & Computing
-
 - [deployhut: Deploy configs for sourcehut pages](https://deployhut.site/) ([comments](https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut))
 
-- [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) ([comments](https://news.ycombinator.com/item?id=51104266))
+- [F/OSS Comics #18: The Birth of 386BSD](https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/) ([comments](https://news.ycombinator.com/item?id=51105800))
+
+- [Building a statically typed shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/) ([comments](https://lobste.rs/s/dcizs5/building_statically_typed_shell))
 
 - [Lite XL compiled into WebAssembly](https://lite-xl.com/playground/) ([comments](https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly))
 
+## AI & Technology
+
+- [Small, quirky, needy: building language models from scratch (CCC talk)](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch) ([comments](https://lobste.rs/s/edkzvc/small_quirky_needy_building_language))
+
+- [Facebook Bars Meta's Own AI Crawler, Which Hit a Small News Site 7,660 Times in Six Days](https://soylentnews.org/article.pl?sid=26%2F12%2F28%2F176258)
+
+- [When a Google AI Overview sends you to Baidu URLs and… there's something “strange”](https://www.mjcachon.com/en/blog/ai-overviews-baidu/) ([comments](https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu))
+
+- [Get Ready For AI In Your Brain](https://tech.slashdot.org/story/26/12/29/1651236/get-ready-for-ai-in-your-brain)
+
+- [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) ([comments](https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai))
+
+- [Anthropic Removes Claude Feature That Silently Scanned Your Devices](https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices)
+
+- [Google Confirms Hacker Stole Code From Two Gemini 4 AI Models](https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models)
+
+- [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) ([comments](https://lobste.rs/s/gr2lrw/google_says_attacker_copied_gemini_4))
+
+- [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) ([comments](https://news.ycombinator.com/item?id=51105330))
+
+- [Microsoft CEO Admits He's Not Convinced AI Is Improving People's Lives](https://slashdot.org/story/26/12/28/1941217/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives)
+
+## Privacy, Security & Regulation
+
+- [Cybersecurity's Holiday from Hell](https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout) ([comments](https://news.ycombinator.com/item?id=51107919))
+
+- [PlayStation's Updated Privacy Policy Allows AI Training With No Apparent Opt-Out](https://yro.slashdot.org/story/26/12/29/0033236/playstations-updated-privacy-policy-allows-ai-training-with-no-apparent-opt-out)
+
+- [The rising threat of destructive embedded wiper malware against critical infrastructure](https://streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760) ([comments](https://lobste.rs/s/wgkmho/rising_threat_destructive_embedded))
+
+- [Big Scientific Publisher Down For Five Days Due To Cybersecurity Incident](https://it.slashdot.org/story/26/12/28/2230244/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident)
+
+## Hardware & Computing
+
+- [Open-Source Linux Project Nearly Triples Battery Life On M4 Max MacBook Pro](https://news.slashdot.org/story/26/12/29/1758206/open-source-linux-project-nearly-triples-battery-life-on-m4-max-macbook-pro)
+
+- [Turning Plastic Waste Into Food Ingredients: What the Process Must Show](https://soylentnews.org/article.pl?sid=26%2F12%2F28%2F1431255)
+
+- [Renewable Power Growth and the Grid Behind It](https://soylentnews.org/article.pl?sid=26%2F12%2F27%2F0511224)
+
 - [Orbital Data Centers Face Questions About the Night Sky](https://soylentnews.org/article.pl?sid=26%2F12%2F27%2F0510203)
 
-- [Singapore Charges Megaspeed Over Alleged Illegal Transfers of Nvidia AI Chips](https://yro.slashdot.org/story/26/12/28/1837237/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips)
+- [TSMC is looking to raise prices by 5% to 10% next year](https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/) ([comments](https://news.ycombinator.com/item?id=51106320))
 
 - [Solaris Gets Closer to a Final Sunset as Oracle Ends Support for All but One Version](https://soylentnews.org/article.pl?sid=26%2F12%2F27%2F0254204)
 
-## Space & Science
-
-- [Scientists Discover Cosmic 'Giant Ring' That May Be Too Big To Exist](https://science.slashdot.org/story/26/12/29/012207/scientists-discover-cosmic-giant-ring-that-may-be-too-big-to-exist)
-
-- [Those times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html) ([comments](https://news.ycombinator.com/item?id=51101836))
-
-## Software Development & Open Source
-
-- [Tips for git e-mail patch workflows in meli](https://meli-email.org/posts/2026-12-28-Patch-workflow.html) ([comments](https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli))
-
-- [Slashdot Asks: What Everyday Task Has Been Needlessly Complicated by Technology?](https://ask.slashdot.org/story/26/12/28/1852215/slashdot-asks-what-everyday-task-has-been-needlessly-complicated-by-technology)
-
-- [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main) ([comments](https://news.ycombinator.com/item?id=51103319))
-
-- [HTML Cheat Sheet](https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html) ([comments](https://lobste.rs/s/jqfali/html_cheat_sheet))
-
-- [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm) ([comments](https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source))
+- [California Cops Arrest Cargo Thieves Accused of Stealing Nvidia Chips Worth $200M](https://soylentnews.org/article.pl?sid=26%2F12%2F27%2F0238202)
